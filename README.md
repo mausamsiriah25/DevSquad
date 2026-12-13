@@ -3,7 +3,7 @@
 > *From AI-generated code to AI-verified engineering.*
 <div align="center">
 
-  <img src="screenshots/workspace.png" width="100%" alt="DevSquad Main Workspace" />
+  <img src="screenshots/Screenshot (452).png" width="100%" alt="DevSquad Main Workspace" />
 
   <p><b>One squad. Multiple AI agents. Verified solutions.</b></p>
 
@@ -13,11 +13,11 @@
 
 <div align="center">
 
-  <img src="screenshots/agent-command-center.png" width="49%" alt="Agent Command Center" />
-  <img src="screenshots/fix-diff.png" width="49%" alt="Fix and Code Diff" />
+  <img src="screenshots/Screenshot (447).png" width="49%" alt="Agent Command Center" />
+  <img src="screenshots/Screenshot (448).png" width="49%" alt="Fix and Code Diff" />
 
-  <img src="screenshots/execution-terminal.png" width="49%" alt="Execution Terminal" />
-  <img src="screenshots/verification-results.png" width="49%" alt="Verification Results" />
+  <img src="screenshots/Screenshot (449).png" width="49%" alt="Execution Terminal" />
+  <img src="screenshots/Screenshot (452).png" width="49%" alt="Verification Results" />
 
 </div>
 
