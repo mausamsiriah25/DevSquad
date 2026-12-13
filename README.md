@@ -1,6 +1,26 @@
 # DevSquad — AI Software Engineering Squad
 
 > *From AI-generated code to AI-verified engineering.*
+<div align="center">
+
+  <img src="screenshots/workspace.png" width="100%" alt="DevSquad Main Workspace" />
+
+  <p><b>One squad. Multiple AI agents. Verified solutions.</b></p>
+
+</div>
+
+## 📸 Application Screenshots
+
+<div align="center">
+
+  <img src="screenshots/agent-command-center.png" width="49%" alt="Agent Command Center" />
+  <img src="screenshots/fix-diff.png" width="49%" alt="Fix and Code Diff" />
+
+  <img src="screenshots/execution-terminal.png" width="49%" alt="Execution Terminal" />
+  <img src="screenshots/verification-results.png" width="49%" alt="Verification Results" />
+
+</div>
+
 
 DevSquad is an AI-powered software engineering workspace where a coordinated squad of specialized AI agents collaborates to diagnose bugs, generate tests, execute code in an isolated sandbox, and objectively verify whether a proposed fix actually works.
 
